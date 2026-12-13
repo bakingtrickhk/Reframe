@@ -1,4 +1,4 @@
-## ReFrame v1.2.0
+## ReFrame v1.0.0
 
 Give old, forgotten Android tablets a second life as a dedicated digital photo frame. Designed to run smoothly on legacy hardware with zero Google Play Services dependencies and no Google login required on the tablet.
 

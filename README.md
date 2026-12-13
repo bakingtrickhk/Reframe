@@ -11,7 +11,7 @@ Give old, forgotten Android tablets a second life as a dedicated digital photo f
 * **Format Support:** Supports `.jpg`, `.png`, and `.webp`.
 
 ### Quick Install
-1. Download `ReFrame-v1.2.0.apk` from **Assets** below onto your tablet.
+1. Download `ReFrame-v1.0.0.apk` from **Assets** below onto your tablet.
 2. Open the file and tap **Install** (enable **Unknown sources** if prompted).
 
 > **Old Tablet Tip (Play Store Crash During Install):**
@@ -32,7 +32,7 @@ Give old, forgotten Android tablets a second life as a dedicated digital photo f
 * **支援格式：** `.jpg`、`.png`、`.webp`。
 
 ### 快速安裝
-1. 從下方 **Assets** 下載 `ReFrame-v1.2.0.apk` 至平板。
+1. 從下方 **Assets** 下載 `ReFrame-v1.0.0.apk` 至平板。
 2. 點擊檔案並選擇**安裝**（若系統提示，請開啟**允許安裝未知來源應用程式**）。
 
 > **舊平板安裝提示（安裝時 Play 商店閃退）：**

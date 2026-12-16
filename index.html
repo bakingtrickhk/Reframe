@@ -390,6 +390,39 @@
             </div>
           </div>
         </div>
+
+        <!-- Real-World Tablet Showcase -->
+        <div class="mt-14 max-w-5xl mx-auto">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-3 px-1">
+            <div>
+              <span data-i18n="real_badge" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                Real Tablet in Action
+              </span>
+              <h2 data-i18n="real_title" class="text-xl sm:text-2xl font-bold text-white mt-1">
+                Live Desk Setup Running ReFrame
+              </h2>
+            </div>
+            <p data-i18n="real_subtitle" class="text-xs sm:text-sm text-slate-400">
+              7-day weather, HK bus ETAs, Spotify bar, capture date &amp; clock on a real tablet.
+            </p>
+          </div>
+
+          <div class="p-2.5 sm:p-4 rounded-3xl bg-gradient-to-b from-slate-800/90 to-slate-900/95 border border-white/15 shadow-2xl">
+            <img
+              src="assets/reframe-real-tablet.jpg"
+              alt="ReFrame running on an Android tablet with 7-day weather forecast, Hong Kong bus ETAs, Spotify play bar, capture date, and ambient clock"
+              class="w-full h-auto rounded-2xl border border-white/10 object-cover"
+              loading="lazy"
+            />
+            <div class="mt-3 flex flex-wrap items-center justify-center sm:justify-start gap-2 px-1">
+              <span data-i18n="real_pill_weather" class="px-3 py-1 rounded-full bg-obsidian/80 border border-white/10 text-[11px] sm:text-xs font-medium text-slate-300">7-Day Weather Forecast</span>
+              <span data-i18n="real_pill_bus" class="px-3 py-1 rounded-full bg-obsidian/80 border border-white/10 text-[11px] sm:text-xs font-medium text-slate-300">Live HK Bus ETA</span>
+              <span data-i18n="real_pill_music" class="px-3 py-1 rounded-full bg-obsidian/80 border border-white/10 text-[11px] sm:text-xs font-medium text-slate-300">Spotify + Capture Date</span>
+              <span data-i18n="real_pill_clock" class="px-3 py-1 rounded-full bg-obsidian/80 border border-white/10 text-[11px] sm:text-xs font-medium text-slate-300">Ambient Clock</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -511,41 +544,75 @@
           <span data-i18n="sim_badge" class="text-xs font-bold uppercase tracking-wider text-amber-300 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">Interactive Demo</span>
           <h2 data-i18n="sim_title" class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-white">Live Tablet Simulator</h2>
           <p data-i18n="sim_subtitle" class="mt-3 text-slate-400 text-base sm:text-lg">
-            Switch scenic photo themes, tune widget transparency and brightness, and drag the clock widget anywhere on the screen.
+            Try every ReFrame widget: toggle Clock, 7-Day Weather, HK Bus ETA, Music Bar &amp; Capture Date, drag any widget, and test zoom &amp; brightness.
           </p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <!-- Controls Panel -->
-          <div class="lg:col-span-4 rounded-2xl bg-surface border border-white/10 p-6 space-y-6">
+          <div class="lg:col-span-4 rounded-2xl bg-surface border border-white/10 p-6 space-y-5">
             <div>
-              <label data-i18n="sim_lbl_theme" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">1. Photo Theme</label>
-              <div class="grid grid-cols-2 gap-2.5">
-                <button type="button" data-scene="sunset" onclick="setSimScene('sunset', this)" data-i18n="sim_scene_sunset" class="sim-scene-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-amber-500/15 border-amber-400 text-amber-200 transition-all">Golden Sunset</button>
-                <button type="button" data-scene="kyoto" onclick="setSimScene('kyoto', this)" data-i18n="sim_scene_kyoto" class="sim-scene-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-obsidian border-white/10 text-slate-300 hover:border-white/25 transition-all">Kyoto Autumn</button>
-                <button type="button" data-scene="pug" onclick="setSimScene('pug', this)" data-i18n="sim_scene_pug" class="sim-scene-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-obsidian border-white/10 text-slate-300 hover:border-white/25 transition-all">Cozy Pug Portrait</button>
-                <button type="button" data-scene="mountain" onclick="setSimScene('mountain', this)" data-i18n="sim_scene_mountain" class="sim-scene-btn px-3 py-2.5 rounded-xl text-xs font-semibold border bg-obsidian border-white/10 text-slate-300 hover:border-white/25 transition-all">Mountain Dawn</button>
+              <label data-i18n="sim_lbl_theme" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">1. Photo Theme</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-scene="sunset" onclick="setSimScene('sunset', this)" data-i18n="sim_scene_sunset" class="sim-scene-btn px-3 py-2 rounded-xl text-xs font-semibold border bg-amber-500/15 border-amber-400 text-amber-200 transition-all">Golden Sunset</button>
+                <button type="button" data-scene="kyoto" onclick="setSimScene('kyoto', this)" data-i18n="sim_scene_kyoto" class="sim-scene-btn px-3 py-2 rounded-xl text-xs font-semibold border bg-obsidian border-white/10 text-slate-300 hover:border-white/25 transition-all">Kyoto Autumn</button>
+                <button type="button" data-scene="pug" onclick="setSimScene('pug', this)" data-i18n="sim_scene_pug" class="sim-scene-btn px-3 py-2 rounded-xl text-xs font-semibold border bg-obsidian border-white/10 text-slate-300 hover:border-white/25 transition-all">Cozy Pug Portrait</button>
+                <button type="button" data-scene="mountain" onclick="setSimScene('mountain', this)" data-i18n="sim_scene_mountain" class="sim-scene-btn px-3 py-2 rounded-xl text-xs font-semibold border bg-obsidian border-white/10 text-slate-300 hover:border-white/25 transition-all">Mountain Dawn</button>
               </div>
             </div>
 
             <div>
-              <div class="flex items-center justify-between text-xs font-semibold mb-2">
-                <label for="sim-opacity" data-i18n="sim_lbl_opacity" class="uppercase tracking-wider text-slate-400">2. Widget Transparency</label>
-                <span id="sim-opacity-val" class="text-amber-300 font-mono">45%</span>
+              <label data-i18n="sim_lbl_widgets" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">2. Active Widgets</label>
+              <div class="flex flex-wrap gap-2">
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-obsidian border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-amber-400/40">
+                  <input type="checkbox" id="sim-chk-weather" checked onchange="toggleSimWidget('sim-w-weather', this.checked)" class="accent-amber-400" />
+                  <span data-i18n="sim_w_weather">Weather + 7-Day</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-obsidian border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-amber-400/40">
+                  <input type="checkbox" id="sim-chk-bus" checked onchange="toggleSimWidget('sim-w-bus', this.checked)" class="accent-amber-400" />
+                  <span data-i18n="sim_w_bus">HK Bus ETA</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-obsidian border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-amber-400/40">
+                  <input type="checkbox" id="sim-chk-music" checked onchange="toggleSimWidget('sim-w-music', this.checked)" class="accent-amber-400" />
+                  <span data-i18n="sim_w_music">Music Bar</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-obsidian border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-amber-400/40">
+                  <input type="checkbox" id="sim-chk-date" checked onchange="toggleSimWidget('sim-w-date', this.checked)" class="accent-amber-400" />
+                  <span data-i18n="sim_w_date">Date &amp; Place</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-obsidian border border-white/10 text-xs text-slate-200 cursor-pointer hover:border-amber-400/40">
+                  <input type="checkbox" id="sim-chk-clock" checked onchange="toggleSimWidget('sim-w-clock', this.checked)" class="accent-amber-400" />
+                  <span data-i18n="sim_w_clock">Clock</span>
+                </label>
               </div>
-              <input id="sim-opacity" type="range" min="10" max="90" value="45" oninput="updateSimStyles()" class="w-full accent-amber-400 cursor-pointer" />
             </div>
 
             <div>
-              <div class="flex items-center justify-between text-xs font-semibold mb-2">
-                <label for="sim-brightness" data-i18n="sim_lbl_brightness" class="uppercase tracking-wider text-slate-400">3. Screen Brightness</label>
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <label for="sim-opacity" data-i18n="sim_lbl_opacity" class="uppercase tracking-wider text-slate-400">3. Widget Transparency</label>
+                <span id="sim-opacity-val" class="text-amber-300 font-mono">55%</span>
+              </div>
+              <input id="sim-opacity" type="range" min="0" max="90" value="55" oninput="updateSimStyles()" class="w-full accent-amber-400 cursor-pointer" />
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <label for="sim-brightness" data-i18n="sim_lbl_brightness" class="uppercase tracking-wider text-slate-400">4. Screen Brightness</label>
                 <span id="sim-brightness-val" class="text-amber-300 font-mono">100%</span>
               </div>
               <input id="sim-brightness" type="range" min="25" max="115" value="100" oninput="updateSimStyles()" class="w-full accent-amber-400 cursor-pointer" />
             </div>
 
-            <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
-              <span data-i18n="sim_drag_hint" class="text-xs text-slate-400">Drag the clock/date widget anywhere on the screen.</span>
+            <div>
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <label for="sim-zoom" data-i18n="sim_lbl_zoom" class="uppercase tracking-wider text-slate-400">5. Photo Zoom</label>
+                <span id="sim-zoom-val" class="text-amber-300 font-mono">1.0x</span>
+              </div>
+              <input id="sim-zoom" type="range" min="100" max="250" value="100" oninput="updateSimStyles()" class="w-full accent-amber-400 cursor-pointer" />
+            </div>
+
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+              <span data-i18n="sim_drag_hint" class="text-xs text-slate-400">Drag any widget freely on the screen (double-click photo to zoom).</span>
               <button type="button" onclick="resetSimWidget()" data-i18n="sim_reset" class="shrink-0 px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold text-slate-200 transition-colors">
                 Reset
               </button>
@@ -557,7 +624,7 @@
             <div class="p-3 sm:p-4 rounded-3xl bg-gradient-to-b from-slate-800 to-slate-900 border border-white/15 shadow-2xl">
               <div id="sim-screen" class="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-obsidian border border-white/10 select-none transition-all duration-300">
                 <!-- Scenic Background -->
-                <div id="sim-bg" class="absolute inset-0 transition-all duration-500" style="background: linear-gradient(135deg, #1E1B4B 0%, #7C2D12 45%, #D97706 85%, #0F172A 100%);">
+                <div id="sim-bg" ondblclick="toggleSimDoubleTapZoom()" class="absolute inset-0 transition-transform duration-300 ease-out origin-center" style="background: linear-gradient(135deg, #1E1B4B 0%, #7C2D12 45%, #D97706 85%, #0F172A 100%);">
                   <!-- Landscape SVG Layer -->
                   <svg id="sim-landscape-svg" class="w-full h-full opacity-75" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                     <circle id="sim-orb" cx="610" cy="145" r="52" fill="#FEF3C7" opacity="0.85" />
@@ -585,23 +652,66 @@
                   </div>
                 </div>
 
-                <!-- Draggable Clock & Date Widget -->
-                <div id="sim-widget" class="absolute top-6 left-6 px-5 py-4 rounded-2xl border border-white/20 backdrop-blur-md text-white cursor-grab active:cursor-grabbing shadow-2xl touch-none" style="background-color: rgba(11, 17, 32, 0.45);">
-                  <div class="flex items-center gap-2 text-[10px] uppercase tracking-wider text-amber-300 font-semibold mb-1">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 8h16M4 16h16"/></svg>
-                    <span data-i18n="sim_widget_drag">Drag Me</span>
+                <!-- 1. Draggable Weather + 7-Day Forecast Widget -->
+                <div id="sim-w-weather" class="sim-widget absolute px-3 py-2 rounded-2xl border border-white/15 backdrop-blur-md text-white cursor-grab active:cursor-grabbing shadow-xl touch-none" style="left: 16px; top: 16px; background-color: rgba(11, 17, 32, 0.55);">
+                  <div class="flex items-center gap-1.5">
+                    <span class="text-sm sm:text-base leading-none">&#9728;&#65039;</span>
+                    <span class="text-sm sm:text-base font-bold leading-none">14&deg;C</span>
+                    <span class="text-[10px] text-slate-300 hidden sm:inline">&middot; Hong Kong</span>
                   </div>
-                  <div class="text-3xl sm:text-4xl font-bold tracking-tight leading-none">20:21</div>
-                  <div class="text-xs text-slate-200 mt-1.5 flex items-center gap-2">
-                    <span data-i18n="sim_widget_date">Sun, Dec 13</span>
-                    <span>&bull;</span>
-                    <span data-i18n="sim_widget_weather" class="text-amber-300 font-semibold">22&deg;C Clear</span>
+                  <div class="text-[9px] text-slate-300 mt-0.5">H 22&deg; &middot; L 14&deg; &middot; 81% RH</div>
+                  <div class="mt-1.5 pt-1 border-t border-white/10 grid grid-cols-7 gap-1 text-center text-[8px] leading-tight">
+                    <div><div class="text-slate-400">Now</div><div>&#9728;&#65039;</div><div class="font-semibold">22/14</div></div>
+                    <div><div class="text-slate-400">Thu</div><div>&#9925;</div><div class="font-semibold">20/15</div></div>
+                    <div><div class="text-slate-400">Fri</div><div>&#127783;&#65039;</div><div class="font-semibold">21/16</div></div>
+                    <div><div class="text-slate-400">Sat</div><div>&#9729;&#65039;</div><div class="font-semibold">20/15</div></div>
+                    <div><div class="text-slate-400">Sun</div><div>&#9728;&#65039;</div><div class="font-semibold">23/16</div></div>
+                    <div><div class="text-slate-400">Mon</div><div>&#9728;&#65039;</div><div class="font-semibold">24/17</div></div>
+                    <div><div class="text-slate-400">Tue</div><div>&#9925;</div><div class="font-semibold">22/16</div></div>
                   </div>
                 </div>
 
-                <div id="sim-caption" data-i18n="sim_scene_sunset" class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/10 text-xs text-slate-200 pointer-events-none">
-                  Golden Sunset
+                <!-- 2. Draggable HK Bus ETA Widget -->
+                <div id="sim-w-bus" class="sim-widget absolute px-3 py-2 rounded-2xl border border-white/15 backdrop-blur-md text-white cursor-grab active:cursor-grabbing shadow-xl touch-none" style="right: 16px; top: 16px; background-color: rgba(11, 17, 32, 0.55);">
+                  <div data-i18n="sim_bus_title" class="text-[9px] font-semibold uppercase tracking-wider text-slate-300 mb-1">HK Bus ETA</div>
+                  <div class="space-y-1 text-[10px]">
+                    <div class="flex items-center gap-1.5">
+                      <span class="px-1.5 py-0.5 rounded bg-rose-600 text-white font-bold text-[9px]">98</span>
+                      <span class="text-amber-300 font-semibold">3m &middot; 17m</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <span class="px-1.5 py-0.5 rounded bg-amber-500 text-obsidian font-bold text-[9px]">790</span>
+                      <span class="text-slate-200 font-semibold">8m &middot; 25m</span>
+                    </div>
+                  </div>
                 </div>
+
+                <!-- 3. Draggable Music Bar Widget -->
+                <div id="sim-w-music" class="sim-widget absolute px-3 py-1.5 rounded-2xl border border-white/15 backdrop-blur-md text-white cursor-grab active:cursor-grabbing shadow-xl touch-none flex items-center gap-2.5" style="left: 16px; bottom: 54px; background-color: rgba(11, 17, 32, 0.55);">
+                  <span class="text-emerald-400 text-xs">&#9835;</span>
+                  <div class="leading-tight">
+                    <div id="sim-music-track" class="text-[10px] font-semibold text-white">Lofi Sunset</div>
+                    <div class="text-[9px] text-slate-300">Spotify</div>
+                  </div>
+                  <div class="flex items-center gap-1 ml-1">
+                    <button type="button" onclick="event.stopPropagation(); simPrevTrack()" class="px-1 text-[10px] text-slate-300 hover:text-white">&#9198;</button>
+                    <button type="button" id="sim-music-play" onclick="event.stopPropagation(); simTogglePlay()" class="px-1 text-[10px] text-amber-300 hover:text-amber-200">&#9208;</button>
+                    <button type="button" onclick="event.stopPropagation(); simNextTrack()" class="px-1 text-[10px] text-slate-300 hover:text-white">&#9197;</button>
+                  </div>
+                </div>
+
+                <!-- 4. Draggable Capture Date & Location Widget -->
+                <div id="sim-w-date" class="sim-widget absolute px-3 py-1.5 rounded-full border border-white/15 backdrop-blur-md text-white cursor-grab active:cursor-grabbing shadow-xl touch-none text-[10px] sm:text-xs font-semibold" style="left: 16px; bottom: 16px; background-color: rgba(11, 17, 32, 0.55);">
+                  <span data-i18n="sim_date_text">Jul 4, 2025 &middot; Kyoto, Japan</span>
+                </div>
+
+                <!-- 5. Draggable Clock Widget -->
+                <div id="sim-w-clock" class="sim-widget absolute px-4 py-2.5 rounded-2xl border border-white/20 backdrop-blur-md text-white cursor-grab active:cursor-grabbing shadow-2xl touch-none text-right" style="right: 16px; bottom: 16px; background-color: rgba(11, 17, 32, 0.55);">
+                  <div class="text-2xl sm:text-3xl font-bold tracking-tight leading-none">22:15</div>
+                  <div data-i18n="sim_widget_date" class="text-[10px] text-slate-200 mt-1">Wed, Dec 16</div>
+                </div>
+
+                <div id="sim-caption" data-i18n="sim_scene_sunset" class="hidden">Golden Sunset</div>
               </div>
             </div>
           </div>
@@ -1293,6 +1403,13 @@
         split_before_err_body: "Your device is no longer compatible with this version of Google Play Store.",
         split_before_btn1: "REPORT",
         split_before_btn2: "OK",
+        real_badge: "Real Tablet in Action",
+        real_title: "Live Desk Setup Running ReFrame",
+        real_subtitle: "7-day weather, HK bus ETAs, Spotify bar, capture date & clock on a real tablet.",
+        real_pill_weather: "7-Day Weather Forecast",
+        real_pill_bus: "Live HK Bus ETA",
+        real_pill_music: "Spotify + Capture Date",
+        real_pill_clock: "Ambient Clock",
 
         cap_badge: "Features",
         cap_title: "Engineered for Legacy Tablets",
@@ -1320,19 +1437,26 @@
 
         sim_badge: "Interactive Demo",
         sim_title: "Live Tablet Simulator",
-        sim_subtitle: "Switch scenic photo themes, tune widget transparency and brightness, and drag the clock widget anywhere on the screen.",
+        sim_subtitle: "Try every ReFrame widget: toggle Clock, 7-Day Weather, HK Bus ETA, Music Bar & Capture Date, drag any widget, and test zoom & brightness.",
         sim_lbl_theme: "1. Photo Theme",
         sim_scene_sunset: "Golden Sunset",
         sim_scene_kyoto: "Kyoto Autumn",
         sim_scene_pug: "Cozy Pug Portrait",
         sim_scene_mountain: "Mountain Dawn",
-        sim_lbl_opacity: "2. Widget Transparency",
-        sim_lbl_brightness: "3. Screen Brightness",
-        sim_drag_hint: "Drag the clock/date widget anywhere on the screen.",
+        sim_lbl_widgets: "2. Active Widgets",
+        sim_w_weather: "Weather + 7-Day",
+        sim_w_bus: "HK Bus ETA",
+        sim_w_music: "Music Bar",
+        sim_w_date: "Date & Place",
+        sim_w_clock: "Clock",
+        sim_lbl_opacity: "3. Widget Transparency",
+        sim_lbl_brightness: "4. Screen Brightness",
+        sim_lbl_zoom: "5. Photo Zoom",
+        sim_drag_hint: "Drag any widget freely on the screen (double-click photo to zoom).",
         sim_reset: "Reset",
-        sim_widget_drag: "Drag Me",
-        sim_widget_date: "Sun, Dec 13",
-        sim_widget_weather: "22°C Clear",
+        sim_bus_title: "HK Bus ETA",
+        sim_date_text: "Jul 4, 2025 · Kyoto, Japan",
+        sim_widget_date: "Wed, Dec 16",
 
         setup_badge: "Documentation",
         setup_title: "Complete Setup Guide",
@@ -1477,6 +1601,13 @@
         split_before_err_body: "您的裝置已不再與此版本的 Google Play 商店相容。",
         split_before_btn1: "回報",
         split_before_btn2: "確定",
+        real_badge: "實機運行展示",
+        real_title: "桌面平板實機運行 ReFrame 畫面",
+        real_subtitle: "實機顯示 7 天天氣預報、香港巴士到站時間、Spotify 音樂列、拍攝日期與時鐘。",
+        real_pill_weather: "7 天天氣預報",
+        real_pill_bus: "即時香港巴士 ETA",
+        real_pill_music: "Spotify + 拍攝日期",
+        real_pill_clock: "桌面時鐘小工具",
 
         cap_badge: "核心功能",
         cap_title: "專為舊世代平板打造",
@@ -1504,19 +1635,26 @@
 
         sim_badge: "互動體驗",
         sim_title: "即時平板相框模擬器",
-        sim_subtitle: "切換不同風景與巴哥犬主題、調整小工具透明度與螢幕亮度，並可在螢幕上自由拖曳時鐘小工具。",
+        sim_subtitle: "一次試玩所有 ReFrame 小工具：自由開關時鐘、7 天天氣預報、香港巴士 ETA、音樂控制列與拍攝日期，任意拖曳位置並模擬縮放與亮度。",
         sim_lbl_theme: "1. 選擇相片主題",
         sim_scene_sunset: "金色夕陽",
         sim_scene_kyoto: "京都秋楓",
         sim_scene_pug: "可愛巴哥犬",
         sim_scene_mountain: "晨霧山景",
-        sim_lbl_opacity: "2. 小工具透明度",
-        sim_lbl_brightness: "3. 螢幕亮度模擬",
-        sim_drag_hint: "可在平板畫面內自由拖曳時鐘與日期小工具。",
-        sim_reset: "重設位置",
-        sim_widget_drag: "按住拖曳",
-        sim_widget_date: "12月13日 週日",
-        sim_widget_weather: "22°C 晴朗",
+        sim_lbl_widgets: "2. 顯示小工具",
+        sim_w_weather: "天氣 + 7天預報",
+        sim_w_bus: "香港巴士 ETA",
+        sim_w_music: "音樂控制列",
+        sim_w_date: "日期與地點",
+        sim_w_clock: "時鐘",
+        sim_lbl_opacity: "3. 小工具透明度",
+        sim_lbl_brightness: "4. 螢幕亮度模擬",
+        sim_lbl_zoom: "5. 相片縮放",
+        sim_drag_hint: "可自由拖曳任何小工具至螢幕任意位置（雙擊相片可縮放）。",
+        sim_reset: "重設全部",
+        sim_bus_title: "香港巴士實時到站",
+        sim_date_text: "2025年7月4日 · 日本京都",
+        sim_widget_date: "週三, 12月 16",
 
         setup_badge: "完整文件",
         setup_title: "安裝與設定教學",
@@ -1796,48 +1934,118 @@
       btn.classList.remove('bg-obsidian', 'border-white/10', 'text-slate-300');
     }
 
+    const simTracks = ['Lofi Sunset', 'Kyoto Rain', 'Ambient Night', 'Morning Coffee'];
+    let simTrackIdx = 0;
+    let simMusicPlaying = true;
+
+    function simTogglePlay() {
+      simMusicPlaying = !simMusicPlaying;
+      document.getElementById('sim-music-play').innerHTML = simMusicPlaying ? '&#9208;' : '&#9654;';
+    }
+
+    function simNextTrack() {
+      simTrackIdx = (simTrackIdx + 1) % simTracks.length;
+      document.getElementById('sim-music-track').textContent = simTracks[simTrackIdx];
+    }
+
+    function simPrevTrack() {
+      simTrackIdx = (simTrackIdx - 1 + simTracks.length) % simTracks.length;
+      document.getElementById('sim-music-track').textContent = simTracks[simTrackIdx];
+    }
+
+    function toggleSimWidget(widgetId, visible) {
+      const el = document.getElementById(widgetId);
+      if (el) el.classList.toggle('hidden', !visible);
+    }
+
+    function toggleSimDoubleTapZoom() {
+      const zoomEl = document.getElementById('sim-zoom');
+      zoomEl.value = Number(zoomEl.value) > 110 ? '100' : '180';
+      updateSimStyles();
+    }
+
     function updateSimStyles() {
       const opacity = document.getElementById('sim-opacity').value;
       const brightness = document.getElementById('sim-brightness').value;
+      const zoom = Number(document.getElementById('sim-zoom').value) / 100;
       document.getElementById('sim-opacity-val').textContent = `${opacity}%`;
       document.getElementById('sim-brightness-val').textContent = `${brightness}%`;
-      document.getElementById('sim-widget').style.backgroundColor = `rgba(11, 17, 32, ${opacity / 100})`;
+      document.getElementById('sim-zoom-val').textContent = `${zoom.toFixed(1)}x`;
+      document.querySelectorAll('.sim-widget').forEach((w) => {
+        w.style.backgroundColor = `rgba(11, 17, 32, ${opacity / 100})`;
+      });
       document.getElementById('sim-screen').style.filter = `brightness(${brightness}%)`;
+      document.getElementById('sim-bg').style.transform = `scale(${zoom})`;
     }
 
-    // Draggable Widget (Mouse + Touch bounded)
+    // Draggable Widgets (All 5 widgets, Mouse + Touch bounded)
     const simScreen = document.getElementById('sim-screen');
-    const simWidget = document.getElementById('sim-widget');
-    let isDragging = false, dragOffsetX = 0, dragOffsetY = 0;
+    let activeDragWidget = null, dragOffsetX = 0, dragOffsetY = 0;
 
-    function startDrag(clientX, clientY) {
-      isDragging = true;
-      const rect = simWidget.getBoundingClientRect();
+    function startDragWidget(widget, clientX, clientY) {
+      activeDragWidget = widget;
+      const screenRect = simScreen.getBoundingClientRect();
+      const rect = widget.getBoundingClientRect();
+      widget.style.right = 'auto';
+      widget.style.bottom = 'auto';
+      widget.style.left = `${rect.left - screenRect.left}px`;
+      widget.style.top = `${rect.top - screenRect.top}px`;
       dragOffsetX = clientX - rect.left;
       dragOffsetY = clientY - rect.top;
     }
 
-    function moveDrag(clientX, clientY) {
-      if (!isDragging) return;
+    function moveDragWidget(clientX, clientY) {
+      if (!activeDragWidget) return;
       const screenRect = simScreen.getBoundingClientRect();
-      const widgetRect = simWidget.getBoundingClientRect();
+      const widgetRect = activeDragWidget.getBoundingClientRect();
       let newLeft = Math.max(8, Math.min(clientX - screenRect.left - dragOffsetX, screenRect.width - widgetRect.width - 8));
       let newTop = Math.max(8, Math.min(clientY - screenRect.top - dragOffsetY, screenRect.height - widgetRect.height - 8));
-      simWidget.style.left = `${newLeft}px`;
-      simWidget.style.top = `${newTop}px`;
+      activeDragWidget.style.left = `${newLeft}px`;
+      activeDragWidget.style.top = `${newTop}px`;
     }
 
-    simWidget.addEventListener('mousedown', (e) => { e.preventDefault(); startDrag(e.clientX, e.clientY); });
-    window.addEventListener('mousemove', (e) => moveDrag(e.clientX, e.clientY));
-    window.addEventListener('mouseup', () => { isDragging = false; });
+    document.querySelectorAll('.sim-widget').forEach((widget) => {
+      widget.addEventListener('mousedown', (e) => {
+        if (e.target.closest('button')) return;
+        e.preventDefault();
+        startDragWidget(widget, e.clientX, e.clientY);
+      });
+      widget.addEventListener('touchstart', (e) => {
+        if (e.target.closest('button')) return;
+        if (e.touches.length === 1) startDragWidget(widget, e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+    });
 
-    simWidget.addEventListener('touchstart', (e) => { if (e.touches.length === 1) startDrag(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
-    window.addEventListener('touchmove', (e) => { if (isDragging && e.touches.length === 1) moveDrag(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
-    window.addEventListener('touchend', () => { isDragging = false; });
+    window.addEventListener('mousemove', (e) => moveDragWidget(e.clientX, e.clientY));
+    window.addEventListener('mouseup', () => { activeDragWidget = null; });
+    window.addEventListener('touchmove', (e) => { if (activeDragWidget && e.touches.length === 1) moveDragWidget(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+    window.addEventListener('touchend', () => { activeDragWidget = null; });
 
     function resetSimWidget() {
-      simWidget.style.left = '24px';
-      simWidget.style.top = '24px';
+      const defaults = {
+        'sim-w-weather': { left: '16px', top: '16px', right: 'auto', bottom: 'auto' },
+        'sim-w-bus':     { left: 'auto', top: '16px', right: '16px', bottom: 'auto' },
+        'sim-w-music':   { left: '16px', top: 'auto', right: 'auto', bottom: '54px' },
+        'sim-w-date':    { left: '16px', top: 'auto', right: 'auto', bottom: '16px' },
+        'sim-w-clock':   { left: 'auto', top: 'auto', right: '16px', bottom: '16px' }
+      };
+      Object.entries(defaults).forEach(([id, pos]) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.classList.remove('hidden');
+        el.style.left = pos.left;
+        el.style.top = pos.top;
+        el.style.right = pos.right;
+        el.style.bottom = pos.bottom;
+      });
+      ['sim-chk-weather', 'sim-chk-bus', 'sim-chk-music', 'sim-chk-date', 'sim-chk-clock'].forEach((id) => {
+        const chk = document.getElementById(id);
+        if (chk) chk.checked = true;
+      });
+      document.getElementById('sim-opacity').value = '55';
+      document.getElementById('sim-brightness').value = '100';
+      document.getElementById('sim-zoom').value = '100';
+      updateSimStyles();
       showToast(t('toast_reset'));
     }
 
